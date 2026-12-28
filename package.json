@@ -1,0 +1,13 @@
+{
+  "name": "bookspace",
+  "version": "1.0.0",
+  "private": true,
+  "description": "BookSpace questionnaire website with TypeScript",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch"
+  },
+  "devDependencies": {
+    "typescript": "^5.8.3"
+  }
+}
