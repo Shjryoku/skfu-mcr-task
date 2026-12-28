@@ -1,0 +1,112 @@
+TAP version 13
+# Subtest: factorial
+ok 1 - factorial
+  ---
+  duration_ms: 1.514322
+  type: 'test'
+  ...
+# Subtest: fibonacci
+ok 2 - fibonacci
+  ---
+  duration_ms: 0.377511
+  type: 'test'
+  ...
+# Subtest: isFalsy follows the task return convention
+ok 3 - isFalsy follows the task return convention
+  ---
+  duration_ms: 2.168893
+  type: 'test'
+  ...
+# Subtest: palindrome
+ok 4 - palindrome
+  ---
+  duration_ms: 0.213923
+  type: 'test'
+  ...
+# Subtest: keepRepeated preserves original chars and order, ignoring case
+ok 5 - keepRepeated preserves original chars and order, ignoring case
+  ---
+  duration_ms: 0.413195
+  type: 'test'
+  ...
+# Subtest: uniqueChars preserves first occurrence and ignores case
+ok 6 - uniqueChars preserves first occurrence and ignores case
+  ---
+  duration_ms: 0.361737
+  type: 'test'
+  ...
+# Subtest: task-00: helloWorld returns and logs greeting
+ok 7 - task-00: helloWorld returns and logs greeting
+  ---
+  duration_ms: 3.219342
+  type: 'test'
+  ...
+# Subtest: task-01: getString returns input
+ok 8 - task-01: getString returns input
+  ---
+  duration_ms: 0.28424
+  type: 'test'
+  ...
+# Subtest: task-02: array helpers
+ok 9 - task-02: array helpers
+  ---
+  duration_ms: 1.270653
+  type: 'test'
+  ...
+# Subtest: task-03: animal description
+ok 10 - task-03: animal description
+  ---
+  duration_ms: 0.224941
+  type: 'test'
+  ...
+# Subtest: task-04: object keys and values
+ok 11 - task-04: object keys and values
+  ---
+  duration_ms: 0.427858
+  type: 'test'
+  ...
+# Subtest: task-05: patchObj creates merged object without mutating source
+ok 12 - task-05: patchObj creates merged object without mutating source
+  ---
+  duration_ms: 0.31091
+  type: 'test'
+  ...
+# Subtest: task-06: deleteItem returns filtered copy
+ok 13 - task-06: deleteItem returns filtered copy
+  ---
+  duration_ms: 0.248155
+  type: 'test'
+  ...
+# Subtest: task-07: multiplyByTwo
+ok 14 - task-07: multiplyByTwo
+  ---
+  duration_ms: 0.358292
+  type: 'test'
+  ...
+# Subtest: task-08: getAssessments
+ok 15 - task-08: getAssessments
+  ---
+  duration_ms: 0.840773
+  type: 'test'
+  ...
+# Subtest: task-09: boolean and string array checks
+ok 16 - task-09: boolean and string array checks
+  ---
+  duration_ms: 0.657024
+  type: 'test'
+  ...
+# Subtest: task-10: return2007
+ok 17 - task-10: return2007
+  ---
+  duration_ms: 0.378773
+  type: 'test'
+  ...
+1..17
+# tests 17
+# suites 0
+# pass 17
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 226.42752

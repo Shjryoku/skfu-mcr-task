@@ -1,0 +1,11 @@
+{
+  "name": "skfu-js-01-solutions",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test:required": "node --test test/required.test.js",
+    "test:optional": "node --test test/optional.test.js",
+    "test": "node --test"
+  }
+}
