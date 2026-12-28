@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f5f1e9">
+  <title>Анкета — BookSpace</title>
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <div class="site-shell">
+    <header class="header">
+      <a class="brand" href="index.html"><span class="brand-mark">b<span>.</span></span><span class="brand-name">bookspace</span></a>
+      <nav class="nav" aria-label="Основная навигация">
+        <a class="nav-link" href="index.html">Главная</a><a class="nav-link" href="profile.html">Мой профиль</a><a class="nav-link nav-cta active" href="form.html">Анкета <span>↗</span></a>
+      </nav>
+    </header>
+
+    <main class="form-page">
+      <div class="page-heading">
+        <p class="eyebrow"><span class="eyebrow-dot"></span> BOOKSPACE MEMBERSHIP</p>
+        <h1>Давай<br><em>знакомиться.</em></h1>
+        <p>Немного расскажи о себе — и мы сохраним твою читательскую визитку.</p>
+        <div class="form-progress"><span>ТВОЯ АНКЕТА</span><span>01 — 01</span></div>
+      </div>
+
+      <form id="profileForm" class="profile-form">
+        <div class="form-section-title"><span>01</span><h2>Основное</h2><i></i></div>
+        <div class="field-grid">
+          <label class="field"><span>Имя <b>*</b></span><input type="text" name="name" placeholder="Например, Анна" required></label>
+          <label class="field"><span>Прозвище</span><input type="text" name="nickname" placeholder="Как тебя называют?"></label>
+          <label class="field field-full"><span>Электронная почта <b>*</b></span><input type="email" name="email" placeholder="you@example.com" required></label>
+          <label class="field"><span>Пароль <b>*</b></span><input type="password" name="password" placeholder="Не менее 6 символов" minlength="6" required></label>
+          <label class="field"><span>Возраст</span><input type="number" name="age" placeholder="Например, 21" min="1" max="120"></label>
+          <label class="field"><span>Дата рождения</span><input type="date" name="birthday"></label>
+          <label class="field"><span>Сколько книг прочитал(а) за лето?</span><input type="number" name="books" placeholder="0" min="0"></label>
+        </div>
+
+        <div class="form-section-title"><span>02</span><h2>Читательский вкус</h2><i></i></div>
+        <div class="field-grid">
+          <label class="field field-full"><span>Любимый жанр</span>
+            <select name="genre"><option value="">Выбери свой жанр</option><option>Фэнтези</option><option>Фантастика</option><option>Детектив</option><option>Романтика</option><option>Классическая литература</option><option>Нон-фикшн</option><option>Ужасы и триллеры</option><option>Другое</option></select>
+          </label>
+          <fieldset class="choice-field field-full"><legend>Как предпочитаешь читать?</legend>
+            <label class="radio-option"><input type="radio" name="format" value="Бумажные книги" checked><span class="custom-radio"></span>Бумажные книги</label>
+            <label class="radio-option"><input type="radio" name="format" value="Электронные книги"><span class="custom-radio"></span>Электронные книги</label>
+            <label class="radio-option"><input type="radio" name="format" value="Аудиокниги"><span class="custom-radio"></span>Аудиокниги</label>
+          </fieldset>
+          <label class="field field-full"><span>Любимая книга</span><input type="text" name="favoriteBook" placeholder="Название и автор"></label>
+          <label class="field field-full"><span>Любимое слово на английском</span><input type="text" name="word" placeholder="Например, serendipity"></label>
+          <label class="field field-full"><span>Расскажи немного о себе</span><textarea name="about" rows="4" placeholder="Что тебя вдохновляет? Какие истории запоминаются?"></textarea></label>
+        </div>
+
+        <div class="form-section-title"><span>03</span><h2>Последние штрихи</h2><i></i></div>
+        <div class="check-list">
+          <label class="check-option"><input type="checkbox" name="news"><span class="custom-check">✓</span><span>Хочу получать новости и книжные рекомендации</span></label>
+          <label class="check-option"><input type="checkbox" name="consent" required><span class="custom-check">✓</span><span>Согласен(на) на обработку данных <b>*</b></span></label>
+        </div>
+        <div class="form-actions"><button class="button button-dark" type="submit">Сохранить анкету <span>↗</span></button><button class="button button-reset" type="reset">Сбросить</button></div>
+        <p class="form-hint">Поля со звёздочкой обязательны для заполнения.</p>
+        <div class="success-message" id="formSuccess" role="status" hidden>Анкета сохранена! Теперь можно открыть свой профиль.</div>
+      </form>
+    </main>
+
+    <footer class="footer">
+      <a class="brand footer-brand" href="index.html"><span class="brand-mark">b<span>.</span></span><span class="brand-name">bookspace</span></a>
+      <p>Читай. Чувствуй. Делись.</p>
+      <div class="footer-links"><a href="index.html">Главная</a><a href="profile.html">Профиль</a><a href="form.html">Анкета</a></div>
+      <small>© 2026 BOOKSPACE · hello@bookspace.club</small>
+    </footer>
+  </div>
+</body>
+</html>
